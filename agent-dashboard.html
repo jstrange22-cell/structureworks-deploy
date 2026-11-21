@@ -4,23 +4,30 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Agent Dashboard - AgentWorks</title>
-  <link rel="icon" type="image/png" sizes="32x32" href="/img/logo-dark.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="site.css?v=20260523">
-  <link rel="stylesheet" href="agent.css?v=20260523">
+  <link rel="icon" href="/favicon.ico?v=202608261157" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/icons/favicon-32.png?v=202608261157">
+  <link rel="icon" type="image/png" sizes="16x16" href="/img/icons/favicon-16.png?v=202608261157">
+  <link rel="apple-touch-icon" href="/img/icons/apple-touch-icon.png?v=202608261157">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#2563eb">
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/inter-latin-var.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/montserrat-latin-var.woff2" crossorigin>
+  <link rel="stylesheet" href="site.css?v=20261112">
+  <link rel="stylesheet" href="agent.css?v=202608261157">
   <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
-  <script src="agent.js?v=20260523"></script>
+  <script src="agent.js?v=202608261157"></script>
   <meta name="robots" content="noindex,nofollow">
+  <script type="speculationrules">
+  {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/agent-*"}}]},"eagerness":"moderate"}]}
+  </script>
 </head>
 <body>
   <header class="agent-header">
     <div class="agent-header-inner">
       <div class="agent-header-left">
-        <a href="/"><img src="/img/logo-full-light.png?v=20260523" alt="StructureWorks"></a>
+        <a href="/"><img src="/img/logo-full-light.png?v=202608261157" alt="StructureWorks"></a>
         <h1>AgentWorks<span>Dashboard</span></h1>
       </div>
       <div class="agent-header-right">
@@ -82,7 +89,7 @@
           <div class="projects-section">
             <div class="projects-header">
               <h2>My Jobs</h2>
-              <a href="/agent-submit" class="btn btn-primary">+ Submit New Job</a>
+              <div style="display:flex; gap:8px; flex-wrap:wrap;"><a href="/agent-inspection-quote" class="btn btn-primary">Inspection quote</a><a href="/agent-submit" class="btn btn-primary">+ Submit New Job</a></div>
             </div>`;
 
         if (!jobs.length) {
