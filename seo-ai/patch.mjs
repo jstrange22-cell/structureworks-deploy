@@ -14,7 +14,7 @@ const NEW_FAQ = [
   {
     q: 'What roofing brands does StructureWorks install?',
     html: 'StructureWorks is an Owens Corning Preferred Contractor, a GAF Certified Contractor and an Atlas Pro+ Installer, and our roofs are backed by manufacturer warranties. <a href="/roofing">See our roofing &rarr;</a>',
-    text: 'StructureWorks is an Owens Corning Preferred Contractor, a GAF Certified Contractor and an Atlas Pro+ Installer, and every roof is backed by the manufacturer’s warranty.',
+    text: 'StructureWorks is an Owens Corning Preferred Contractor, a GAF Certified Contractor and an Atlas Pro+ Installer, and our roofs are backed by manufacturer warranties.',
   },
   {
     q: 'How do I get a roof estimate?',
