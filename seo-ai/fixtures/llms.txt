@@ -1,0 +1,12 @@
+# StructureWorks
+> Synthetic test fixture built from lines read on the live llms.txt (Nov 29, 2026). Not the live file.
+
+- Phone: (865) 630-4073
+- Address: 410 Montbrook Ln, Ste 104, Knoxville, TN 37919
+- Hours: Mon–Fri 8:00am–5:00pm, Sat 8:00am–4:00pm (Eastern Time)
+- Service area: Knox, Blount, Loudon, and Sevier counties
+- Licensed & insured in Tennessee, general liability + workers' comp, all work to code, workmanship warranty
+
+## Pages
+- [Roofing](https://structureworkstn.com/roofing)
+- [Decks](https://structureworkstn.com/decks)
